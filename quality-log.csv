@@ -1,0 +1,6 @@
+step,issue,action,rows_affected,rows_remaining
+1,Raw file loaded,None,0,525
+2,Exact duplicate rows,"Removed, kept first copy",25,500
+3,Invalid date and/or missing unit_price,Moved to quarantine.csv,17,483
+4,Category spacing and capitalisation,Trimmed and capitalised,8,483
+5,Revenue column added,"quantity x unit_price; returned = 0",483,483

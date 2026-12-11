@@ -1,0 +1,4 @@
+test_name,input,expected_result,observed_result,pass_fail,evidence_file
+Normal case,retail-sales-clean.csv,483 rows & revenue 699180,483 rows & revenue 699180,pass,task1.png
+Empty input,"Header only, no records ",0 records,,pass,task2.png
+Rule violation,30 February 2026 with no unit_price , invalid date and missing price,,pass,task3.png
